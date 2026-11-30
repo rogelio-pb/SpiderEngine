@@ -39,6 +39,15 @@
     <ClCompile Include="source\Rendering\Texture2D.cpp">
       <Filter>Archivos de origen\Rendering</Filter>
     </ClCompile>
+    <ClCompile Include="source\Rendering\DepthStencilView.cpp">
+      <Filter>Archivos de origen\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Rendering\RasterizerState.cpp">
+      <Filter>Archivos de origen\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Rendering\RenderTargetView.cpp">
+      <Filter>Archivos de origen\Rendering</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Engine\API.h">
@@ -75,6 +84,12 @@
       <Filter>Archivos de encabezado\Rendering</Filter>
     </ClInclude>
     <ClInclude Include="include\Rendering\InputLayout.h">
+      <Filter>Archivos de encabezado\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Rendering\RasterizerState.h">
+      <Filter>Archivos de encabezado\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Rendering\ShaderProgram.h">
       <Filter>Archivos de encabezado\Rendering</Filter>
     </ClInclude>
   </ItemGroup>

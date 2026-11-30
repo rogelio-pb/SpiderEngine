@@ -3,21 +3,21 @@
 
 class Device;
 class DeviceContext;
-class Texture;
+class Texture2D;
 
 class 
 DepthStencilView
 {
 public:
-	DepthStencilView();
-	~DepthStencilView();
+	DepthStencilView() = default;
+	~DepthStencilView() = default;
 
 	HRESULT
-	init(Device& device, Texture& depthStencil, DXGI_FORMAT format);
+	init(Device& device, Texture2D& depthStencil, DXGI_FORMAT format);
 
 	HRESULT
 	init(Device& device,
-			Texture& depthStencil,
+			Texture2D& depthStencil,
 			DXGI_FORMAT format,
 			D3D11_DSV_DIMENSION viewDimension);
 
