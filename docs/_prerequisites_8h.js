@@ -9,6 +9,10 @@ var _prerequisites_8h =
       [ "PNG", "_prerequisites_8h.html#ab8685fb7f8f0003664786f0e1e04f65aa842c5fc4bbe3f780e57c76d1a3cafe9f", null ],
       [ "JPG", "_prerequisites_8h.html#ab8685fb7f8f0003664786f0e1e04f65aa193eff471c99a2d5cad5433221091f7f", null ]
     ] ],
+    [ "ShaderType", "_prerequisites_8h.html#a6230e1b9ecbf2d82d10856fd7e1fde46", [
+      [ "VERTEX_SHADER", "_prerequisites_8h.html#a6230e1b9ecbf2d82d10856fd7e1fde46a63f069899614a9d92dd3c59d0aa97c91", null ],
+      [ "PIXEL_SHADER", "_prerequisites_8h.html#a6230e1b9ecbf2d82d10856fd7e1fde46a279b3a8fd9f35e982c7c0e8733b1e66d", null ]
+    ] ],
     [ "Engine_Initialize", "_prerequisites_8h.html#a45310dce70dbd5a2e5313c1e06205b1a", null ],
     [ "Engine_Render", "_prerequisites_8h.html#a70b342fcd3498b6ca1114796e15050a9", null ],
     [ "Engine_Shutdown", "_prerequisites_8h.html#a47a6aad3fca008bd527e0f5fd0fee348", null ],

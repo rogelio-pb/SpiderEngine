@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['handle_5fcloser_0',['handle_closer',['../struct_direct_x_1_1handle__closer.html',1,'DirectX::handle_closer'],['../struct_helpers_1_1handle__closer.html',1,'Helpers::handle_closer']]],
-  ['header_5ft_1',['header_t',['../struct_v_b_o_1_1header__t.html',1,'VBO']]]
+  ['vertex_0',['Vertex',['../struct_engine_1_1_implementation_1_1_vertex.html',1,'Engine::Implementation::Vertex'],['../struct_vertex.html',1,'Vertex']]]
 ];
