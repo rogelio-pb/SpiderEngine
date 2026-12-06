@@ -46,6 +46,12 @@ struct
     float color[4];
 };
 
+enum
+    ShaderType {
+    VERTEX_SHADER = 0,
+    PIXEL_SHADER = 1
+};
+
 
 template<typename T>
 void SafeRelease(T*& object) noexcept
