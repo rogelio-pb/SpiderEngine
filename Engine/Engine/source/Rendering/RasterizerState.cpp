@@ -2,6 +2,12 @@
 #include "Rendering/Device.h"
 #include "Rendering/DeviceContext.h"
 
+// La clase RasterizerState encapsula el estado del rasterizador de DirectX 11,
+// que controla cómo se convierten las primitivas geométricas en píxeles.
+// Esta clase administra la creación, el uso y la liberación del estado del rasterizador,
+// incluyendo el modo de relleno, el descarte de caras,
+// la orientación de los triángulos frontales y el recorte por profundidad.
+
 HRESULT
 RasterizerState::init(Device device) {
 	D3D11_RASTERIZER_DESC rasterizerDesc = {};
